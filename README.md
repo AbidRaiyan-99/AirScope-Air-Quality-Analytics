@@ -71,7 +71,8 @@ The model achieved an MAE of 12.60, showing a modest improvement over the persis
 ```text
 AirScope-Air-Quality-Analytics/
 │
-├── AirScope: Air Quality Analytics & AQI Prediction.ipynb
+├── AirScope_Air_Quality_Analytics_&_AQI_Prediction.ipynb
+├── air_quality_historical.csv
 └── README.md
 ```
 
